@@ -16,7 +16,7 @@ welcome to the fyi laboratory!
 * how to sustainably gamify development and grow contribution...
 * developers can open an issue to ask about any idea they may like
 * developers can generate from any template
-* [webmural.dev](https://webmural.dev) redirects to github
+* [webmural.dev](https://webmural.dev) redirects to github but could do more one day
 * the [homepage readme](http://github.com/webmural/io#readme) has notes
 * *hypothesis* initial commit timestamps tell when a repo was born
 
