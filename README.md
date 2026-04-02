@@ -1,4 +1,4 @@
-# fyi <br> <sup>for your information</sup>
+# fyi <br> <sup>for your imagination</sup>
 
 welcome to the fyi laboratory! 
 
@@ -27,14 +27,10 @@ welcome to the fyi laboratory!
 
 ## api idea
 
-`fyi(<var>repository</var>)` returns an info object
+<code>fyi(<var>repository</var>)</code> returns an info object
 
 like `fyi("webmural/goofy")` for [goofy mural](https://webmural.com/goofy)
 
-### possible methods
-
-```js
-fyi.dob(<var>repo</var>)
-fyi.parents(<var>repo</var>) 
-fyi.peers(<var>repo</var>)
-```
+* `fyi.dob`
+* `fyi.parents`
+* `fyi.peers`
